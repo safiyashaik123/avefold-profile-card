@@ -1,0 +1,62 @@
+﻿<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="The personal profile of Shaik Safiya Begum, Software Engineer and AI & Full Stack Developer.">
+  <title>Shaik Safiya Begum — Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Shaik Safiya Begum, home"><span class="wordmark-mark">S</span><span>Portfolio<span class="wordmark-period">.</span></span></a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"></path></svg>
+        <span class="theme-label">Dark mode</span>
+      </button>
+    </header>
+
+    <section class="profile-card" id="home" aria-labelledby="profile-name">
+      <div class="card-accent" aria-hidden="true"></div>
+      <div class="profile-content">
+        <div class="intro-column">
+          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OPEN TO OPPORTUNITIES</div>
+          <p class="greeting">Hello, I'm</p>
+          <h1 id="profile-name">Shaik Safiya<br><span>Begum</span></h1>
+          <p class="role">Software Engineer <span aria-hidden="true">·</span><br class="mobile-break"> AI &amp; Full Stack Developer</p>
+          <p class="bio">I build thoughtful digital experiences and intelligent products, bringing ideas to life through clean code and curious problem-solving.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/safiya-shaik123/">Let's connect <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="details-column" aria-label="Profile details">
+          <div class="portrait" id="portrait"><img class="profile-photo" src="Safiya%20Shaik.png" alt="Shaik Safiya Begum"><span class="portrait-fallback" aria-hidden="true">S</span><i class="portrait-status" aria-hidden="true"></i></div>
+          <div class="detail-block">
+            <p class="section-label">A FEW THINGS I WORK WITH</p>
+            <ul class="skills" aria-label="Skills">
+              <li><span class="skill-index">01</span><span>Python</span></li>
+              <li><span class="skill-index">02</span><span>React</span></li>
+              <li><span class="skill-index">03</span><span>TypeScript</span></li>
+            </ul>
+          </div>
+          <div class="contact" id="contact">
+            <div><p class="section-label">HAVE A PROJECT IN MIND?</p><p class="contact-copy">I'd love to hear about it.</p></div>
+            <button class="copy-button" id="copy-email" type="button" data-email="safiyashaik41796@gmail.com" aria-describedby="copy-status">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+              <span>Copy email</span>
+            </button>
+            <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </aside>
+      </div>
+      <footer class="card-footer"><span>DESIGNED WITH INTENTION</span><span>© <span id="year"></span> SHAIK SAFIYA BEGUM</span></footer>
+    </section>
+    <p class="page-note">A little about me, and a good place to start a conversation.</p>
+  </main>
+</body>
+</html>
+
+
+
